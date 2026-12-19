@@ -61,6 +61,27 @@ const form=document.createElement("div");form.className="notion hidden";form.inn
 add.onclick=()=>form.classList.toggle("hidden");$("cancelBtn").onclick=()=>form.classList.add("hidden");
 $("saveBtn").onclick=()=>{const name=$("nName").value.trim();if(!name){$("nName").focus();return}if(!data[k])data[k]=[];data[k].push({id:"local-"+Date.now(),name,errors:Math.max(1,Number($("nErrors").value)||1),detail:$("nDetail").value.trim(),date:$("nDate").value,status:$("nStatus").value});save();render()};
 exp.onclick=()=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.href=u;a.download="suivi-erreurs-las.json";a.click();URL.revokeObjectURL(u)};
+if(selectedSubject===6 && selectedChapter===0){
+const recap=document.createElement("section");recap.className="notion";recap.style.marginTop="12px";
+const rh=document.createElement("h3");rh.textContent="📚 Rappels essentiels — L’atome";
+const rb=document.createElement("div");rb.style.marginTop="10px";
+rb.innerHTML="";
+const items=[
+["Structure atomique","Z = numéro atomique = nombre de protons. A = nombre de masse = protons + neutrons. Donc N = A − Z. Pour un atome neutre : nombre d’électrons = Z."],
+["Isotopes","Même Z (même élément), mais A différent : ils ont un nombre de neutrons différent."],
+["Désintégration α","Émission d’un noyau d’hélium (⁴₂He) : A diminue de 4 et Z diminue de 2."],
+["Désintégration β⁻","Émission d’un électron : un neutron devient un proton. A ne change pas ; Z augmente de 1."],
+["Désintégration β⁺","Émission d’un positon : un proton devient un neutron. A ne change pas ; Z diminue de 1."],
+["Rayonnement γ","Émission d’un photon gamma : A et Z ne changent pas ; le noyau perd de l’énergie."],
+["Électronégativité","Capacité d’un atome engagé dans une liaison à attirer les électrons de cette liaison. Grandeur sans unité. Tendance générale : augmente vers le haut et la droite du tableau périodique ; le fluor est le plus électronégatif."],
+["Énergie d’un photon","E = hν = hc/λ. h = constante de Planck ; ν = fréquence ; c = vitesse de la lumière ; λ = longueur d’onde. Plus ν est grande (et λ petite), plus l’énergie est élevée."],
+["Énergie d’ionisation (EI)","Énergie nécessaire pour arracher un électron à un atome isolé à l’état gazeux. Elle est positive. Les énergies successives augmentent : EI₁ < EI₂ < EI₃."],
+["Affinité électronique (AE)","Dans la convention de ton cours : énergie libérée lorsqu’un atome neutre capte un électron pour former un anion. Le cours la présente comme l’opposé de l’énergie d’ionisation."],
+["À ne pas confondre","Électronégativité : attraction des électrons dans une liaison. Énergie d’ionisation : énergie à fournir pour arracher un électron. Affinité électronique : énergie associée à la capture d’un électron."]
+];
+items.forEach(([t,d])=>{const el=document.createElement("div");el.style.margin="9px 0";const h=document.createElement("strong");h.textContent=t;const p=document.createElement("p");p.style.margin="3px 0 0";p.textContent=d;el.append(h,p);rb.append(el)});
+recap.append(rh,rb);host.append(recap);
+}
 const noteBox=document.createElement("section");noteBox.className="notion";noteBox.style.marginTop="12px";
 const noteTitle=document.createElement("h3");noteTitle.textContent="📝 Mes notes pour ce chapitre";
 const noteHint=document.createElement("p");noteHint.className="sub";noteHint.textContent="Note ici les notions que tu ne maîtrises pas encore, les exercices à refaire ou les détails à retenir.";
