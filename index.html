@@ -14,14 +14,14 @@ h1{font-size:clamp(23px,3vw,34px);letter-spacing:-.7px;margin:0}header p{color:v
 .layout{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:16px;align-items:start}.panel{padding:18px}.panel h2{margin:0 0 4px;font-size:20px}.sub{color:var(--muted);font-size:13px}.chapters{display:flex;flex-direction:column;gap:8px;margin-top:15px}.chapter{width:100%;text-align:left;background:var(--panel2);border:1px solid transparent;color:var(--txt);border-radius:12px;padding:12px;cursor:pointer;font:inherit}.chapter.active{border-color:#7199d4;background:#223652}.chapter b{display:block}.chapter small{color:var(--muted)}.content{min-height:320px}.empty{padding:45px 20px;text-align:center;color:var(--muted)}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.btn{border:1px solid var(--line);background:#24344d;color:var(--txt);border-radius:10px;padding:9px 13px;cursor:pointer;font:inherit}.btn.primary{background:#365b8e;border-color:#527eb8}.btn.danger{background:#482a35}.btn:hover{filter:brightness(1.15)}
 .notions{display:flex;flex-direction:column;gap:10px;margin-top:14px}.notion{border:1px solid var(--line);background:#121b2a;border-radius:13px;padding:14px}.notion-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.notion h3{margin:0;font-size:16px}.count{font-variant-numeric:tabular-nums;color:var(--bad);font-weight:700}.meta{color:var(--muted);font-size:12px;margin-top:5px}.notion p{margin:8px 0 0;color:#c5d0e0}.pill{font-size:11px;border:1px solid var(--line);border-radius:30px;padding:3px 8px;color:var(--muted)}
-.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}input,textarea,select{width:100%;background:#0d1523;border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--txt);font:inherit}textarea{min-height:76px;resize:vertical}.wide{grid-column:1/-1}.hidden{display:none!important}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}input,textarea,select{width:100%;background:#0d1523;border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--txt);font:inherit}textarea{min-height:76px;resize:vertical}.wide{grid-column:1/-1}.hidden{display:none!important}.syncbar{margin:0 0 16px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#142238;color:var(--muted);font-size:13px}.syncbar strong{color:var(--good)}
 footer{color:var(--muted);font-size:12px;margin-top:22px;text-align:center}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}}
 </style></head>
 <body>
 <header><div><h1>Suivi des erreurs <span style="color:var(--accent)">·</span> LAS Santé</h1><p>Comprendre tes erreurs, repérer les notions fragiles et suivre tes progrès.</p></div><button class="btn" id="themeBtn">☼ Affichage</button></header>
 <main class="wrap">
-<div class="stats"><div class="stat"><small>Erreurs enregistrées</small><strong id="total">0</strong></div><div class="stat"><small>Notions suivies</small><strong id="notionTotal">0</strong></div><div class="stat"><small>Chapitres concernés</small><strong id="chapterTotal">0</strong></div><div class="stat"><small>Matières suivies</small><strong id="subjectTotal">0</strong></div></div>
+<div class="syncbar" id="syncStatus">Synchronisation avec le fichier central des erreurs…</div><div class="stats"><div class="stat"><small>Erreurs enregistrées</small><strong id="total">0</strong></div><div class="stat"><small>Notions suivies</small><strong id="notionTotal">0</strong></div><div class="stat"><small>Chapitres concernés</small><strong id="chapterTotal">0</strong></div><div class="stat"><small>Matières suivies</small><strong id="subjectTotal">0</strong></div></div>
 <div class="section-label">1 · Choisir une matière</div><nav class="subjects" id="subjects"></nav>
 <div class="layout"><aside class="panel"><h2 id="subjectTitle">Matière</h2><div class="sub">Chapitres dans l'ordre du cours</div><div class="chapters" id="chapters"></div></aside>
 <section class="panel content" id="detail"><div class="empty">Sélectionne une matière, puis un chapitre pour consulter les notions et les erreurs.</div></section></div>
@@ -42,7 +42,32 @@ const catalog=[
 {name:"Mathématiques",chapters:["Chapitre 1 — méthodes et exercices","Chapitre 2 — méthodes et exercices","Exercices mélangés des chapitres 1–2","Chapitre 3 — méthodes et exercices","Chapitre 4 — méthodes et exercices","Exercices mélangés des chapitres 3–4"]}
 ];
 let data=JSON.parse(localStorage.getItem("las-errors-v1")||"{}"),selectedSubject=0,selectedChapter=0;
-const $=id=>document.getElementById(id);const save=()=>localStorage.setItem("las-errors-v1",JSON.stringify(data));
+const $=id=>document.getElementById(id);
+const save=()=>localStorage.setItem("las-errors-v1",JSON.stringify(data));
+function mergeData(remote,local){
+ const out=JSON.parse(JSON.stringify(remote||{}));
+ for(const [k,items] of Object.entries(local||{})){
+  if(!Array.isArray(items))continue;
+  if(!Array.isArray(out[k]))out[k]=[];
+  for(const item of items){
+   const sig=x=>x.id||[x.name||"",x.date||"",x.detail||""].join("|");
+   if(!out[k].some(x=>sig(x)===sig(item)))out[k].push(item);
+  }
+ }
+ return out;
+}
+async function loadCentralData(){
+ try{
+  const response=await fetch("./data.json?ts="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const remote=await response.json();
+  data=mergeData(remote,data);save();
+  $("syncStatus").innerHTML='<strong>✓ Données centrales synchronisées.</strong> Les erreurs ajoutées après nos corrections de QCM apparaîtront ici au prochain chargement.';
+ }catch(e){
+  $("syncStatus").textContent="Impossible de joindre le fichier central pour le moment. Les données déjà présentes dans ce navigateur restent affichées.";
+ }
+ render();
+}
 const key=(s,c)=>s+"::"+c;const entries=()=>Object.entries(data);
 function stats(){let ns=0,errs=0,chs=new Set();for(const [k,v] of entries()){if(v.length){ns+=v.length;chs.add(k);v.forEach(n=>errs+=Number(n.errors||0))}}$("total").textContent=errs;$("notionTotal").textContent=ns;$("chapterTotal").textContent=chs.size;$("subjectTotal").textContent=new Set([...chs].map(k=>k.split("::")[0])).size}
 function renderSubjects(){$("subjects").innerHTML="";catalog.forEach((s,i)=>{let b=document.createElement("button");b.className="subject "+(i===selectedSubject?"active":"");b.textContent=s.name;b.onclick=()=>{selectedSubject=i;selectedChapter=0;render()};$("subjects").append(b)})}
@@ -50,7 +75,7 @@ function renderChapters(){$("subjectTitle").textContent=catalog[selectedSubject]
 function renderDetail(){let s=catalog[selectedSubject],c=s.chapters[selectedChapter],k=key(selectedSubject,selectedChapter),list=data[k]||[];let total=list.reduce((a,x)=>a+Number(x.errors||0),0);
 $("detail").innerHTML='<div class="sub">'+s.name+'</div><h2>'+c+'</h2><p class="sub">'+list.length+' notion(s) suivie(s) · '+total+' erreur(s) cumulée(s)</p><div class="toolbar"><button class="btn primary" id="addBtn">＋ Ajouter une notion / erreur</button><button class="btn" id="exportBtn">Exporter mes données</button><button class="btn" id="importBtn">Importer une sauvegarde</button><input id="importFile" type="file" accept="application/json" class="hidden"></div><div id="addForm" class="notion hidden"><h3>Nouvelle entrée</h3><div class="formgrid"><input id="nName" placeholder="Notion (ex. liaison osidique)"><input id="nErrors" type="number" min="1" value="1" placeholder="Nombre d'erreurs"><textarea id="nDetail" class="wide" placeholder="Précision : proposition ratée, piège, explication…"></textarea><input id="nDate" type="date"><select id="nStatus"><option value="fragile">À retravailler</option><option value="en-cours">En cours d'acquisition</option><option value="maitrise">Maîtrisée</option></select></div><div class="toolbar"><button class="btn primary" id="saveBtn">Enregistrer</button><button class="btn" id="cancelBtn">Annuler</button></div></div><div class="notions" id="notions"></div>';
 $("addBtn").onclick=()=>$("addForm").classList.toggle("hidden");$("cancelBtn").onclick=()=>$("addForm").classList.add("hidden");
-$("saveBtn").onclick=()=>{let name=$("nName").value.trim();if(!name){$("nName").focus();return}if(!data[k])data[k]=[];data[k].push({name,errors:Math.max(1,Number($("nErrors").value)||1),detail:$("nDetail").value.trim(),date:$("nDate").value,status:$("nStatus").value});save();render()};
+$("saveBtn").onclick=()=>{let name=$("nName").value.trim();if(!name){$("nName").focus();return}if(!data[k])data[k]=[];data[k].push({id:"local-"+Date.now()+"-"+Math.random().toString(16).slice(2),name,errors:Math.max(1,Number($("nErrors").value)||1),detail:$("nDetail").value.trim(),date:$("nDate").value,status:$("nStatus").value});save();render()};
 $("exportBtn").onclick=()=>download(JSON.stringify(data,null,2),"suivi-erreurs-las.json","application/json");
 $("importBtn").onclick=()=>$("importFile").click();$("importFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let v=JSON.parse(await f.text());if(!v||typeof v!=="object"||Array.isArray(v))throw Error();data=v;save();render()}catch{alert("Fichier de sauvegarde invalide.")}};
 let box=$("notions");if(!list.length){box.innerHTML='<div class="empty">Aucune erreur enregistrée dans ce chapitre pour le moment.<br>Ajoute une notion dès qu’un QCM révèle une difficulté.</div>';return}
@@ -60,4 +85,5 @@ function download(content,name,type){let a=document.createElement("a"),u=URL.cre
 function render(){renderSubjects();renderChapters();renderDetail();stats()}
 $("themeBtn").onclick=()=>{document.body.classList.toggle("light");if(document.body.classList.contains("light")){document.documentElement.style.colorScheme="light";document.body.style.background="#edf2f8";document.body.style.color="#182338"}else{document.documentElement.style.colorScheme="dark";document.body.style.background="";document.body.style.color=""}};
 render();
+loadCentralData();
 </script></body></html>
