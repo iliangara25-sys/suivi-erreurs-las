@@ -32,5 +32,23 @@
       "date": "2026-12-19",
       "status": "fragile"
     }
+  ],
+  "6::0": [
+    {
+      "id": "qcm-chimie-atome-2026-12-19-electronegativite",
+      "name": "QCM L’atome — Électronégativité : grandeur sans unité",
+      "errors": 1,
+      "detail": "Réponse donnée : B cochée à tort. À retenir : l’électronégativité est une grandeur sans dimension ; elle caractérise la capacité d’un atome engagé dans une liaison à attirer vers lui les électrons de cette liaison. Elle ne s’exprime pas en joules.",
+      "date": "2026-12-19",
+      "status": "fragile"
+    },
+    {
+      "id": "qcm-chimie-atome-2026-12-19-quantification-niveaux",
+      "name": "QCM L’atome — Nombre quantique principal et quantification",
+      "errors": 1,
+      "detail": "Réponse donnée : E non cochée. À retenir : l’énergie des électrons est quantifiée ; ils ne peuvent occuper que certains niveaux d’énergie autorisés. Le nombre quantique principal n prend des valeurs entières positives ; n = 1 correspond à l’état fondamental et n > 1 à un état excité.",
+      "date": "2026-12-19",
+      "status": "fragile"
+    }
   ]
 }
