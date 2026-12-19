@@ -10,25 +10,25 @@
     },
     {
       "id": "qcm-bilan-2026-12-19-q6",
-      "name": "QCM bilan — Q6 : proposition B oubliée",
+      "name": "QCM bilan — Q6 : réduction des oses et formation des alditols",
       "errors": 1,
-      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. Erreur : proposition B non cochée. Le thème précis de la question n'est pas récupérable avec certitude ; à compléter à partir de l'énoncé pour éviter d'attribuer une mauvaise notion.",
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. Erreur : proposition B non cochée. À retenir : la réduction d'une fonction carbonyle d'un ose peut former un alditol (polyol), par exemple le glucose peut être réduit en sorbitol. Ne pas confondre réduction du carbonyle et oxydation.",
       "date": "2026-12-19",
       "status": "fragile"
     },
     {
       "id": "qcm-bilan-2026-12-19-q7",
-      "name": "QCM bilan — Q7 : proposition E cochée à tort",
+      "name": "QCM bilan — Q7 : oxydation et réduction des dérivés d'oses",
       "errors": 1,
-      "detail": "Réponses données : A, B, C, D, E. Réponses attendues : A, B, C, D. Erreur : proposition E cochée à tort. Le thème précis de la question n'est pas récupérable avec certitude ; à compléter à partir de l'énoncé pour éviter d'attribuer une mauvaise notion.",
+      "detail": "Réponses données : A, B, C, D, E. Réponses attendues : A, B, C, D. Erreur : proposition E cochée à tort. À retenir : un alditol résulte de la réduction du groupement carbonyle d'un ose, et non de son oxydation. Distinguer acide aldonique (oxydation de la fonction aldéhyde), acide uronique (oxydation de l'alcool primaire terminal) et alditol (réduction du carbonyle).",
       "date": "2026-12-19",
       "status": "fragile"
     },
     {
       "id": "qcm-bilan-2026-12-19-q9",
-      "name": "QCM bilan — Q9 : proposition A cochée à tort",
+      "name": "QCM bilan — Q9 : liaison osido-oside et pouvoir réducteur",
       "errors": 1,
-      "detail": "Réponses données : A, B, C, D. Réponses attendues : B, C, D. Erreur : proposition A cochée à tort. Le thème précis de la question n'est pas récupérable avec certitude ; à compléter à partir de l'énoncé pour éviter d'attribuer une mauvaise notion.",
+      "detail": "Réponses données : A, B, C, D. Réponses attendues : B, C, D. Erreur : proposition A cochée à tort. À retenir : une liaison osido-oside engage les deux carbones anomériques des oses et ne laisse pas de fonction réductrice libre ; elle est donc non réductrice. Une liaison osido-ose peut conserver un pouvoir réducteur si un carbone anomérique reste libre.",
       "date": "2026-12-19",
       "status": "fragile"
     }
