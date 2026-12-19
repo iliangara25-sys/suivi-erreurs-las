@@ -1,1 +1,36 @@
-{}
+{
+  "0::0": [
+    {
+      "id": "qcm-bilan-2026-12-19-q5",
+      "name": "QCM bilan — Q5 : réaction de Maillard",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C, D, E. Réponses attendues : A, B, C, D. Erreur : E a été cochée à tort. À retenir : la réaction de Maillard implique un sucre réducteur et une fonction α-aminée ; elle est favorisée par la chaleur et un pH de 6 à 10 ; elle peut dégrader des acides aminés essentiels. Elle n'améliore pas systématiquement la qualité nutritionnelle.",
+      "date": "2026-12-19",
+      "status": "fragile"
+    },
+    {
+      "id": "qcm-bilan-2026-12-19-q6",
+      "name": "QCM bilan — Q6 : proposition B oubliée",
+      "errors": 1,
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. Erreur : proposition B non cochée. Le thème précis de la question n'est pas récupérable avec certitude ; à compléter à partir de l'énoncé pour éviter d'attribuer une mauvaise notion.",
+      "date": "2026-12-19",
+      "status": "fragile"
+    },
+    {
+      "id": "qcm-bilan-2026-12-19-q7",
+      "name": "QCM bilan — Q7 : proposition E cochée à tort",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C, D, E. Réponses attendues : A, B, C, D. Erreur : proposition E cochée à tort. Le thème précis de la question n'est pas récupérable avec certitude ; à compléter à partir de l'énoncé pour éviter d'attribuer une mauvaise notion.",
+      "date": "2026-12-19",
+      "status": "fragile"
+    },
+    {
+      "id": "qcm-bilan-2026-12-19-q9",
+      "name": "QCM bilan — Q9 : proposition A cochée à tort",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C, D. Réponses attendues : B, C, D. Erreur : proposition A cochée à tort. Le thème précis de la question n'est pas récupérable avec certitude ; à compléter à partir de l'énoncé pour éviter d'attribuer une mauvaise notion.",
+      "date": "2026-12-19",
+      "status": "fragile"
+    }
+  ]
+}
