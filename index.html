@@ -67,17 +67,29 @@ const rh=document.createElement("h3");rh.textContent="📚 Rappels essentiels �
 const rb=document.createElement("div");rb.style.marginTop="10px";
 rb.innerHTML="";
 const items=[
-["Structure atomique","Z = numéro atomique = nombre de protons. A = nombre de masse = protons + neutrons. Donc N = A − Z. Pour un atome neutre : nombre d’électrons = Z."],
-["Isotopes","Même Z (même élément), mais A différent : ils ont un nombre de neutrons différent."],
-["Désintégration α","Émission d’un noyau d’hélium (⁴₂He) : A diminue de 4 et Z diminue de 2."],
-["Désintégration β⁻","Émission d’un électron : un neutron devient un proton. A ne change pas ; Z augmente de 1."],
-["Désintégration β⁺","Émission d’un positon : un proton devient un neutron. A ne change pas ; Z diminue de 1."],
-["Rayonnement γ","Émission d’un photon gamma : A et Z ne changent pas ; le noyau perd de l’énergie."],
-["Électronégativité","Capacité d’un atome engagé dans une liaison à attirer les électrons de cette liaison. Grandeur sans unité. Tendance générale : augmente vers le haut et la droite du tableau périodique ; le fluor est le plus électronégatif."],
-["Énergie d’un photon","E = hν = hc/λ. h = constante de Planck ; ν = fréquence ; c = vitesse de la lumière ; λ = longueur d’onde. Plus ν est grande (et λ petite), plus l’énergie est élevée."],
-["Énergie d’ionisation (EI)","Énergie nécessaire pour arracher un électron à un atome isolé à l’état gazeux. Elle est positive. Les énergies successives augmentent : EI₁ < EI₂ < EI₃."],
-["Affinité électronique (AE)","Dans la convention de ton cours : énergie libérée lorsqu’un atome neutre capte un électron pour former un anion. Le cours la présente comme l’opposé de l’énergie d’ionisation."],
-["À ne pas confondre","Électronégativité : attraction des électrons dans une liaison. Énergie d’ionisation : énergie à fournir pour arracher un électron. Affinité électronique : énergie associée à la capture d’un électron."]
+["Numéro atomique Z et composition","Z = nombre de protons du noyau : il identifie l’élément chimique. Dans un atome neutre, nombre d’électrons = Z. Dans un ion, le noyau ne change pas : seul le nombre d’électrons varie."],
+["Nombre de masse A et neutrons N","A = nombre total de nucléons = protons + neutrons. Donc N = A − Z. Attention : A est un nombre de nucléons, pas la masse atomique en grammes. Notation d’un nucléide : ᴬ_ZX."],
+["Isotopes","Deux isotopes ont le même Z (même élément) mais des A différents : ils ont donc des nombres de neutrons différents. Exemple du cours : ¹²₆C et ¹⁴₆C."],
+["Radioactivité : principe","La radioactivité peut être naturelle ou artificielle. Elle vient de l’instabilité du noyau, pas des électrons. Le noyau évolue vers une configuration plus stable en émettant des particules ou un rayonnement."],
+["Désintégration α","Le noyau émet une particule α, composée de 2 protons et 2 neutrons (⁴₂He). Pour le noyau fils : A' = A − 4 et Z' = Z − 2."],
+["Désintégration β⁻","En cas d’excès de neutrons : un neutron se transforme en proton avec émission d’un électron β⁻ (et d’un antineutrino). A ne change pas ; Z augmente de 1."],
+["Désintégration β⁺","En cas d’excès de protons : un proton se transforme en neutron avec émission d’un positon β⁺. A ne change pas ; Z diminue de 1."],
+["Rayonnement γ","Un noyau excité libère un photon γ pour perdre de l’énergie. Il n’y a pas de changement du nombre de protons ni de neutrons : A et Z restent identiques."],
+["Électrons et couches électroniques","Les électrons forment le nuage électronique et sont répartis en couches d’énergies différentes, à des distances définies du noyau dans le modèle du cours. La couche la plus externe est la couche de valence."],
+["Masse de l’atome et unité u","Presque toute la masse de l’atome est concentrée dans le noyau ; la masse des électrons est très faible. 1 u (ou uma) = 1/12 de la masse de l’isotope ¹²C ≈ 1,67 × 10⁻²⁷ kg."],
+["Ion, cation et anion","Un ion est chargé car les charges positives et négatives ne se compensent plus. Cation : charge +, perte d’électrons. Anion : charge −, gain d’électrons. Le noyau d’un ion simple reste identique à celui de l’atome correspondant."],
+["Stabilité : duet et octet","Les atomes tendent vers une couche de valence complète, proche de celle d’un gaz noble. Duet : 2 électrons sur la couche externe (petits Z, selon le cours). Octet : 8 électrons sur la couche externe. Seule la couche de valence est considérée dans cette règle."],
+["Énergie d’ionisation (EI)","Énergie à fournir pour arracher un ou plusieurs électrons (les moins liés) à un atome à l’état gazeux. Elle est toujours positive et s’exprime en eV ou en J. 1 eV = 1,6 × 10⁻¹⁹ J."],
+["Ionisations successives","Chaque électron arraché rend généralement le suivant plus difficile à enlever : EI₁ < EI₂ < EI₃… Savoir lire et comparer les énergies de première, deuxième et troisième ionisation."],
+["Affinité électronique (AE)","Dans la convention de ce cours : énergie dégagée lorsqu’un atome neutre capte un électron et forme un anion. Le cours présente l’AE comme l’opposé de l’EI : bien distinguer perte d’électron (EI) et capture d’électron (AE)."],
+["Électronégativité","Grandeur sans unité qui mesure la capacité d’un atome engagé dans une liaison à attirer vers lui les électrons de cette liaison. Ce n’est ni une énergie en joules, ni l’énergie nécessaire pour arracher un électron."],
+["Tendance de l’électronégativité","Plus un atome est petit, plus son électronégativité est élevée. Elle augmente globalement vers le haut et la droite du tableau périodique. Fluor : le plus électronégatif ; francium : le moins selon le cours. Les gaz inertes ont peu ou pas d’électronégativité."],
+["Modèle de Bohr : absorption","Un électron peut absorber de l’énergie (thermique, électrique, cinétique ou électromagnétique) et passer sur une couche de plus haute énergie : l’atome passe à un état excité, instable."],
+["Modèle de Bohr : émission","En revenant vers un niveau plus bas, l’électron libère l’énergie absorbée sous forme de lumière, transportée par un photon. Absorption : niveau supérieur ; émission : retour vers un niveau inférieur."],
+["Photon et quanta","Un photon est une particule sans masse qui transporte l’énergie lumineuse, visible ou non. L’énergie est échangée par quantités discrètes : un quantum est une quantité élémentaire d’énergie ; un rayonnement est un flux de photons."],
+["Énergie d’un photon","E = hν, en joules. h = constante de Planck = 6,626 × 10⁻³⁴ J·s ; ν = fréquence du rayonnement (en Hz). À fréquence plus élevée, énergie du photon plus élevée."],
+["Niveaux d’énergie et nombre quantique n","L’énergie électronique est quantifiée : seules certaines valeurs sont autorisées. n est le nombre quantique principal et prend des valeurs entières. n = 1 : état fondamental ; n > 1 : état excité. Quand n augmente, l’électron est en moyenne plus éloigné du noyau, jusqu’à l’ionisation."],
+["Pièges classiques à savoir éviter","Z = protons, pas protons + neutrons. A = protons + neutrons. Isotopes : même Z, A différent. γ ne modifie ni A ni Z. Électronégativité est sans unité. EI est une énergie fournie ; AE correspond à une capture d’électron. Un photon transporte de l’énergie mais n’a pas de masse."]
 ];
 items.forEach(([t,d])=>{const el=document.createElement("div");el.style.margin="9px 0";const h=document.createElement("strong");h.textContent=t;const p=document.createElement("p");p.style.margin="3px 0 0";p.textContent=d;el.append(h,p);rb.append(el)});
 recap.append(rh,rb);host.append(recap);
