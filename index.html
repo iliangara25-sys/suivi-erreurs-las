@@ -29,20 +29,17 @@ footer{color:var(--muted);font-size:12px;margin-top:22px;text-align:center}
 </main>
 <script>
 const catalog=[
-{name:"Biochimie",chapters:["Les glucides","Les lipides","Les protéines","Autres chapitres (à compléter)"]},
-{name:"Biologie cellulaire",chapters:Array.from({length:7},(_,i)=>"Chapitre "+(i+1))},
+{name:"Biochimie",chapters:["Les glucides","Les lipides","Les protéines","Cours 4 — intitulé à compléter","Cours 5 — intitulé à compléter","Cours 6 — intitulé à compléter","Cours 7 — intitulé à compléter"]},
+{name:"Biologie cellulaire",chapters:["Chapitre 1 — titre à confirmer","Chapitre 2 — titre à confirmer","Chapitre 3 — titre à confirmer","Chapitre 4 — titre à confirmer","Chapitre 5 — titre à confirmer","Chapitre 6 — titre à confirmer","Chapitre 7 — titre à confirmer"]},
 {name:"Biologie moléculaire",chapters:Array.from({length:7},(_,i)=>"Cours "+(i+1))},
-{name:"Sciences biologiques",chapters:Array.from({length:6},(_,i)=>"Polycopié "+(i+1))},
+{name:"Sciences biologiques",chapters:Array.from({length:6},(_,i)=>"Poly "+(i+1))},
 {name:"Physiologie",chapters:Array.from({length:5},(_,i)=>"Chapitre "+(i+1))},
-{name:"Anatomie",chapters:["Chapitres à compléter"]},
-{name:"Chimie générale (majeure)",chapters:["L'atome","Chapitre 2","Chapitre 3","Chapitre 4"]},
-{name:"Numérique en santé",chapters:["Cours et exercices à compléter"]},
-{name:"SSH",chapters:["Cours et notions à compléter"]},
-{name:"Biophysique",chapters:["Cours théoriques","Acide-base et solutions tampons","Radioactivité","Milieux intérieurs","Biophysique pratique"]},
-{name:"Histologie — Professeur 1",chapters:["Cours à compléter"]},
-{name:"Histologie — Professeur 2",chapters:["Cours à compléter"]},
-{name:"Chimie — Christelle Cofez (mineure)",chapters:["Cours à compléter"]},
-{name:"Mathématiques",chapters:["Chapitres à compléter"]}
+{name:"Anatomie — membre inférieur",chapters:["Bases et repères généraux","Os iliaque","Fémur","Articulation coxo-fémorale","Patella, tibia et fibula","Articulation fémoro-tibiale","Ligaments croisés : LCA et LCP","Os du pied","Talus et calcanéus","Articulation talo-tibiale","Vue d’ensemble des muscles postérieurs","Grand fessier","Moyen et petit fessiers","Tenseur du fascia lata (TFL)","Coupe transversale : tête fémorale et ilio-psoas","Coupe de la région inguinale","Piriforme : grande incisure, foramen ischiatique et innervation","Obturateurs interne et externe","Carré fémoral","Vue d’ensemble des muscles de la cuisse","Quadriceps","Adducteurs : plans superficiel et moyen","Adducteurs : plan profond","Ischio-jambiers","Muscles de la jambe : partie 1","Muscles de la jambe : partie 2","Muscles de la jambe : partie 3","Muscles du pied"]},
+{name:"Chimie générale",chapters:["L’atome","Chapitre 2 — titre à compléter","Chapitre 3 — titre à compléter","Chapitre 4 — titre à compléter"]},
+{name:"Chimie organique",chapters:["Chapitre 1 — théorie, exercices et correction","Chapitre 2 — théorie, exercices et correction","Chapitre 3 — théorie, exercices et correction","Chapitre 4 — théorie, exercices et correction"]},
+{name:"Chimie analytique",chapters:["Chapitre 1 — théorie, méthodes, exercices et correction","Chapitre 2 — théorie, méthodes, exercices et correction","Chapitre 3 — théorie, méthodes, exercices et correction","Chapitre 4 — théorie, méthodes, exercices et correction"]},
+{name:"Usage du numérique",chapters:["Chapitre 1 — théorie, mémorisation et calculs","Chapitre 2 — théorie, mémorisation et calculs","Chapitre 3 — théorie, mémorisation et calculs","Chapitre 4 — théorie, mémorisation et calculs","Chapitre 5 — théorie, mémorisation et calculs","Chapitre 6 — théorie, mémorisation et calculs","Calculs mélangés sans calculatrice"]},
+{name:"Mathématiques",chapters:["Chapitre 1 — méthodes et exercices","Chapitre 2 — méthodes et exercices","Exercices mélangés des chapitres 1–2","Chapitre 3 — méthodes et exercices","Chapitre 4 — méthodes et exercices","Exercices mélangés des chapitres 3–4"]}
 ];
 let data=JSON.parse(localStorage.getItem("las-errors-v1")||"{}"),selectedSubject=0,selectedChapter=0;
 const $=id=>document.getElementById(id);const save=()=>localStorage.setItem("las-errors-v1",JSON.stringify(data));
