@@ -108,5 +108,23 @@
       "date": "2026-12-20",
       "status": "fragile"
     }
+  ],
+  "4::0": [
+    {
+      "id": "poly4-nucleole-roles",
+      "name": "POLY4 — Nucléole : rôle dans la formation des ribosomes",
+      "errors": 1,
+      "detail": "Erreur au QCM : le rôle du nucléole n’a pas été correctement identifié. À retenir : le nucléole est une région du noyau dépourvue de membrane ; il participe à la transcription des ARN ribosomiques et à l’assemblage des sous-unités ribosomiques. Il ne contient pas la majorité de l’ADN de la cellule.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly4-neurones-pyramidaux",
+      "name": "POLY4 — Neurones pyramidaux : neurotransmission généralement excitatrice",
+      "errors": 1,
+      "detail": "Erreur au QCM : les neurones pyramidaux ont été considérés comme GABAergiques inhibiteurs. À retenir : les neurones pyramidaux du cortex et de l’hippocampe sont généralement glutamatergiques et excitateurs.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    }
   ]
 }
