@@ -109,7 +109,7 @@
       "status": "fragile"
     }
   ],
-  "4::0": [
+  "3::3": [
     {
       "id": "poly4-nucleole-roles",
       "name": "POLY4 — Nucléole : rôle dans la formation des ribosomes",
@@ -125,6 +125,14 @@
       "detail": "Erreur au QCM : les neurones pyramidaux ont été considérés comme GABAergiques inhibiteurs. À retenir : les neurones pyramidaux du cortex et de l’hippocampe sont généralement glutamatergiques et excitateurs.",
       "date": "2026-12-20",
       "status": "fragile"
+    },
+    {
+      "id": "poly4-exercice-souris-a-faire",
+      "name": "POLY4 — À faire : exercice sur les souris (pages 64–65)",
+      "errors": 0,
+      "detail": "Exercice à réaliser dans le POLY4 : étudier les croisements portant sur la couleur du pelage des souris, formuler l’hypothèse d’un gène avec différents allèles, identifier les lignées pures homozygotes et justifier les deux croisements avec des schémas ou échiquiers de croisement. À cocher comme tâche de travail, pas comme erreur.",
+      "date": "2026-12-20",
+      "status": "à faire"
     }
   ]
 }
