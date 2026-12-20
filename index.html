@@ -60,6 +60,9 @@ const bar=document.createElement("div");bar.className="toolbar";const add=docume
 if(selectedSubject===3 && (selectedChapter===0 || selectedChapter===1)){
  const fiche=document.createElement("a");fiche.className="btn primary";fiche.href="fiches/poly1-2.html";fiche.textContent="📘 Ouvrir la fiche POLY1–2";fiche.style.textDecoration="none";fiche.style.display="inline-block";bar.append(fiche);
 }
+if(selectedSubject===3 && selectedChapter===2){
+ const fiche=document.createElement("a");fiche.className="btn primary";fiche.href="fiches/poly3.html";fiche.textContent="📘 Ouvrir la fiche POLY3";fiche.style.textDecoration="none";fiche.style.display="inline-block";bar.append(fiche);
+}
 if(selectedSubject===3 && selectedChapter===3){
  const fiche=document.createElement("a");fiche.className="btn primary";fiche.href="fiches/poly4.html";fiche.textContent="📘 Ouvrir la fiche POLY4";fiche.style.textDecoration="none";fiche.style.display="inline-block";bar.append(fiche);
 }
