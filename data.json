@@ -50,5 +50,63 @@
       "date": "2026-12-19",
       "status": "fragile"
     }
+  ],
+  "3::0": [
+    {
+      "id": "poly3-organisation-hierarchique",
+      "name": "POLY3 — Organisation hiérarchique du muscle",
+      "errors": 1,
+      "detail": "À retenir : muscle → faisceaux → fibres musculaires → myofibrilles → sarcomères. Les faisceaux regroupent des fibres musculaires, pas des myofibrilles.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly3-tendons-ligaments",
+      "name": "POLY3 — Tendons et ligaments",
+      "errors": 1,
+      "detail": "À retenir : les tendons relient les muscles aux os ; les ligaments relient généralement deux os.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly3-noyaux-myotubes-myofibres",
+      "name": "POLY3 — Position des noyaux",
+      "errors": 1,
+      "detail": "À retenir : les myotubes présentent des noyaux centraux ; les myofibres matures présentent des noyaux périphériques.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly3-calcium-actine",
+      "name": "POLY3 — Rôle du calcium",
+      "errors": 1,
+      "detail": "À retenir : le calcium rend accessibles les sites de fixation de la myosine sur l’actine.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly3-dystrophine-architecture",
+      "name": "POLY3 — Rôle structural de la dystrophine",
+      "errors": 1,
+      "detail": "À retenir : la dystrophine participe au maintien de l’architecture des cellules musculaires.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly3-dystrophine-lien-matrice",
+      "name": "POLY3 — Dystrophine et matrice extracellulaire",
+      "errors": 1,
+      "detail": "À retenir : la dystrophine établit un lien entre l’actine intracellulaire et la matrice extracellulaire.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly3-cycle-actine-myosine",
+      "name": "POLY3 — Ordre du cycle actine-myosine",
+      "errors": 1,
+      "detail": "À retenir : après activation, la tête de myosine se fixe sur l’actine avant le pivotement qui provoque le glissement des filaments.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    }
   ]
 }
