@@ -133,6 +133,54 @@
       "detail": "Exercice à réaliser dans le POLY4 : étudier les croisements portant sur la couleur du pelage des souris, formuler l’hypothèse d’un gène avec différents allèles, identifier les lignées pures homozygotes et justifier les deux croisements avec des schémas ou échiquiers de croisement. À cocher comme tâche de travail, pas comme erreur.",
       "date": "2026-12-20",
       "status": "à faire"
+    },
+    {
+      "id": "poly4-qcm15-mutation-somatique",
+      "name": "POLY4 — QCM 1 : mutation somatique et clone",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, C, E. Réponses attendues : A, C, E. Erreur : B cochée à tort. Une mutation somatique apparue dans une cellule ne touche pas toutes les cellules de l’organisme ; elle peut être transmise aux cellules filles issues de cette cellule et former un clone.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly4-qcm15-brassage-interchromosomique",
+      "name": "POLY4 — QCM 3 : brassage interchromosomique",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, C, D. Réponses attendues : A, B, C, E. Erreur : D cochée à tort et E oubliée. Interchromosomique = répartition indépendante des chromosomes homologues de différentes paires ; intrachromosomique = échange de segments entre chromatides homologues (crossing-over).",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly4-qcm15-hemophilie-x",
+      "name": "POLY4 — QCM 9 : hémophilie A liée à X",
+      "errors": 1,
+      "detail": "Réponse donnée : B, C, D, E. Réponses attendues : A, B, C, E. Erreur : A oubliée et D cochée à tort. L’hémophilie A est liée à une anomalie du gène du facteur VIII situé sur X ; la transmission est récessive liée à X et les hommes sont préférentiellement concernés car ils n’ont qu’un chromosome X.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly4-qcm15-monosomie-turner",
+      "name": "POLY4 — QCM 11 : monosomie X et syndrome de Turner",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, D. Réponses attendues : A, B, D, E. Erreur : E oubliée. Selon le cours, la monosomie X responsable du syndrome de Turner est la seule monosomie homogène viable chez l’être humain.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly4-qcm15-anomalies-caryotype",
+      "name": "POLY4 — QCM 12 : trisomies et polyploïdies",
+      "errors": 1,
+      "detail": "Réponse donnée : A uniquement. Réponses attendues : A, B, D, E. Erreurs : B, D et E oubliées. Klinefelter = XXY ; triploïdie humaine = 69 chromosomes (3n) ; tétraploïdie = 92 chromosomes (4n). Triple X = XXX, tandis que XYY correspond au syndrome de Jacob.",
+      "date": "2026-12-20",
+      "status": "fragile"
+    },
+    {
+      "id": "poly4-qcm15-polyploidie-vegetaux",
+      "name": "POLY4 — QCM 13 : polyploïdie chez les végétaux",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, C. Réponses attendues : A, B, C, D. Erreur : D oubliée. La polyploïdie est fréquente chez les végétaux. Exemple du cours : le bananier est triploïde (3n = 33) ; la pomme de terre est tétraploïde (4n = 48).",
+      "date": "2026-12-20",
+      "status": "fragile"
     }
   ]
 }
