@@ -107,6 +107,22 @@
       "detail": "À retenir : après activation, la tête de myosine se fixe sur l’actine avant le pivotement qui provoque le glissement des filaments.",
       "date": "2026-12-20",
       "status": "fragile"
+    },
+    {
+      "id": "poly3-exercice-souris-a-faire",
+      "name": "POLY3 — À faire : exercice sur les souris",
+      "errors": 0,
+      "detail": "Exercice à réaliser : étudier les croisements sur la couleur du pelage des souris, identifier les lignées pures et les génotypes, puis justifier les résultats à l’aide de schémas ou d’échiquiers de croisement. Tâche à cocher comme travail à faire, pas comme erreur.",
+      "date": "2026-12-20",
+      "status": "à faire"
+    },
+    {
+      "id": "poly3-conventions-phenotype-genotype-a-apprendre",
+      "name": "POLY3 — À apprendre : conventions d’écriture du phénotype et du génotype",
+      "errors": 0,
+      "detail": "Conventions à maîtriser : le phénotype s’écrit entre crochets, par exemple [A] ; le génotype s’écrit entre parenthèses, en représentant les deux allèles portés par les chromosomes homologues séparés par //, par exemple (A//a). Pour un homozygote : (A//A) ou (a//a) ; pour un hétérozygote : (A//a). Savoir appliquer correctement ces notations dans les croisements et les échiquiers de croisement.",
+      "date": "2026-12-20",
+      "status": "à faire"
     }
   ],
   "3::3": [
