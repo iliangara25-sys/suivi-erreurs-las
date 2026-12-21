@@ -31,70 +31,6 @@
       "detail": "Réponses données : A, B, C, D. Réponses attendues : B, C, D. Erreur : proposition A cochée à tort. À retenir : une liaison osido-oside engage les deux carbones anomériques des oses et ne laisse pas de fonction réductrice libre ; elle est donc non réductrice. Une liaison osido-ose peut conserver un pouvoir réducteur si un carbone anomérique reste libre.",
       "date": "2026-12-19",
       "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m01-generalites",
-      "name": "Métabolisme des glucides — M01 : anabolisme, catabolisme, ATP et NADH",
-      "errors": 2,
-      "detail": "Réponses données : C, D, E. Réponses attendues : A, B, D, E. A et B oubliées ; C cochée à tort. À retenir : le catabolisme correspond aux réactions de dégradation/oxydation et fournit de l’énergie ; l’anabolisme correspond aux biosynthèses et consomme de l’énergie. L’ATP est produit notamment par le catabolisme et utilisé pour alimenter les réactions cellulaires, dont l’anabolisme. Le NADH est un cofacteur réduit qui alimente la chaîne respiratoire et intervient dans des réactions de biosynthèse. ATP et NADH sont continuellement produits et consommés.",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m02-digestion-amidon",
-      "name": "Métabolisme des glucides — M02 : digestion de l’amidon",
-      "errors": 1,
-      "detail": "Réponses données : A, B, D. Réponses attendues : A, B, D, E. E oubliée. À retenir : les α-amylases salivaire et pancréatique hydrolysent les liaisons α(1-4), mais pas efficacement les liaisons α(1-6) ; la digestion peut donc laisser des dextrines limites. Les produits comprennent notamment maltose et maltotriose. Les α-glucosidases intestinales interviennent ensuite pour achever la digestion des glucides.",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m06-devenir-pyruvate",
-      "name": "Métabolisme des glucides — M06 : devenir du pyruvate",
-      "errors": 1,
-      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. B oubliée. À retenir : en anaérobiose, la lactate déshydrogénase réduit le pyruvate en lactate et réoxyde le NADH en NAD⁺, ce qui permet à la glycolyse de se poursuivre. En aérobiose, la pyruvate déshydrogénase transforme le pyruvate en acétyl-CoA par décarboxylation oxydative, avec libération de CO₂. Selon le bilan chiffré retenu dans ce QCM/cours, l’entrée d’un pyruvate dans le cycle de Krebs est associée à 15 ATP, soit 30 ATP par glucose ; vérifier ce chiffre avec le support de cours si besoin.",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m07-regulation-glycolyse",
-      "name": "Métabolisme des glucides — M07 : régulation de la glycolyse",
-      "errors": 2,
-      "detail": "Réponses données : A, B, D. Réponses attendues : A, B, C, D, E. C et E oubliées. À retenir : les trois enzymes régulatrices des étapes irréversibles sont l’hexokinase, la PFK-1 et la pyruvate kinase. Un niveau énergétique élevé (ATP) inhibe notamment PFK-1 et pyruvate kinase ; l’accumulation de glucose-6-phosphate exerce un rétrocontrôle négatif sur l’hexokinase. Un niveau énergétique bas (AMP) active PFK-1. Le fructose-1,6-bisphosphate active la pyruvate kinase par activation anticipée (feed-forward).",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m09-enzymes-neoglucogenese",
-      "name": "Métabolisme des glucides — M09 : enzymes spécifiques de la néoglucogenèse",
-      "errors": 4,
-      "detail": "Réponses données : E. Réponses attendues : A, B, C, D. Les quatre enzymes spécifiques ont été oubliées et E cochée à tort. À connaître dans l’ordre des réactions : pyruvate carboxylase (pyruvate → oxaloacétate) ; phosphoénolpyruvate carboxykinase/PEPCK (oxaloacétate → phosphoénolpyruvate) ; fructose-1,6-bisphosphatase (fructose-1,6-bisphosphate → fructose-6-phosphate) ; glucose-6-phosphatase (glucose-6-phosphate → glucose). Hexokinase/glucokinase catalyse au contraire glucose → glucose-6-phosphate et n’est pas une enzyme spécifique de la néoglucogenèse.",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m11-glycerol-neoglucogenese",
-      "name": "Métabolisme des glucides — M11 : glycérol et néoglucogenèse",
-      "errors": 2,
-      "detail": "Réponses données : A, B, D, E. Réponses attendues : A, B, C, D. C oubliée et E cochée à tort. À retenir : le glycérol provient de la lipolyse des triglycérides. La glycérol kinase le transforme en glycérol-3-phosphate en consommant de l’ATP. La glycérol-3-phosphate déshydrogénase le convertit ensuite en dihydroxyacétone phosphate (DHAP) avec le NAD⁺. Le DHAP rejoint la néoglucogenèse au niveau des trioses phosphates. Le glycérol n’est pas d’abord transformé en alanine.",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m14-regulation-glycemie",
-      "name": "Métabolisme des glucides — M14 : mécanismes hyperglycémiants et hypoglycémiants",
-      "errors": 1,
-      "detail": "Réponses données : A, B, C. Réponses attendues : A, B, C, D. D oubliée. À retenir : glycogénolyse et néoglucogenèse augmentent la disponibilité du glucose et sont hyperglycémiantes ; glycogénogenèse et glycolyse consomment/stockent le glucose et sont hypoglycémiantes. Ne pas confondre glycogénolyse (déstockage) et glycogénogenèse (stockage).",
-      "date": "2026-12-21",
-      "status": "fragile"
-    },
-    {
-      "id": "bioch-glucides-m15-insuline-glucagon",
-      "name": "Métabolisme des glucides — M15 : régulation hormonale, glucagon et insuline",
-      "errors": 1,
-      "detail": "Réponses données : A, B, C. Réponses attendues : A, B, C, D. D oubliée. À retenir : le glucagon est hyperglycémiant ; il stimule notamment glycogénolyse et néoglucogenèse et inhibe glycogénogenèse. L’insuline est hypoglycémiante ; elle favorise l’utilisation et le stockage du glucose, stimule la glycogénogenèse et inhibe glycogénolyse et néoglucogenèse. Leurs effets métaboliques sont globalement antagonistes.",
-      "date": "2026-12-21",
-      "status": "fragile"
     }
   ],
   "6::0": [
@@ -260,6 +196,72 @@
       "errors": 1,
       "detail": "Réponse donnée : A, B, C. Réponses attendues : A, B, C, D. Erreur : D oubliée. La polyploïdie est fréquente chez les végétaux. Exemple du cours : le bananier est triploïde (3n = 33) ; la pomme de terre est tétraploïde (4n = 48).",
       "date": "2026-12-20",
+      "status": "fragile"
+    }
+  ],
+  "0::1": [
+    {
+      "id": "bioch-glucides-m01-generalites",
+      "name": "Métabolisme des glucides — M01 : anabolisme, catabolisme, ATP et NADH",
+      "errors": 2,
+      "detail": "Réponses données : C, D, E. Réponses attendues : A, B, D, E. A et B oubliées ; C cochée à tort. À retenir : le catabolisme correspond aux réactions de dégradation/oxydation et fournit de l’énergie ; l’anabolisme correspond aux biosynthèses et consomme de l’énergie. L’ATP est produit notamment par le catabolisme et utilisé pour alimenter les réactions cellulaires, dont l’anabolisme. Le NADH est un cofacteur réduit qui alimente la chaîne respiratoire et intervient dans des réactions de biosynthèse. ATP et NADH sont continuellement produits et consommés.",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m02-digestion-amidon",
+      "name": "Métabolisme des glucides — M02 : digestion de l’amidon",
+      "errors": 1,
+      "detail": "Réponses données : A, B, D. Réponses attendues : A, B, D, E. E oubliée. À retenir : les α-amylases salivaire et pancréatique hydrolysent les liaisons α(1-4), mais pas efficacement les liaisons α(1-6) ; la digestion peut donc laisser des dextrines limites. Les produits comprennent notamment maltose et maltotriose. Les α-glucosidases intestinales interviennent ensuite pour achever la digestion des glucides.",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m06-devenir-pyruvate",
+      "name": "Métabolisme des glucides — M06 : devenir du pyruvate",
+      "errors": 1,
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. B oubliée. À retenir : en anaérobiose, la lactate déshydrogénase réduit le pyruvate en lactate et réoxyde le NADH en NAD⁺, ce qui permet à la glycolyse de se poursuivre. En aérobiose, la pyruvate déshydrogénase transforme le pyruvate en acétyl-CoA par décarboxylation oxydative, avec libération de CO₂. Selon le bilan chiffré retenu dans ce QCM/cours, l’entrée d’un pyruvate dans le cycle de Krebs est associée à 15 ATP, soit 30 ATP par glucose ; vérifier ce chiffre avec le support de cours si besoin.",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m07-regulation-glycolyse",
+      "name": "Métabolisme des glucides — M07 : régulation de la glycolyse",
+      "errors": 2,
+      "detail": "Réponses données : A, B, D. Réponses attendues : A, B, C, D, E. C et E oubliées. À retenir : les trois enzymes régulatrices des étapes irréversibles sont l’hexokinase, la PFK-1 et la pyruvate kinase. Un niveau énergétique élevé (ATP) inhibe notamment PFK-1 et pyruvate kinase ; l’accumulation de glucose-6-phosphate exerce un rétrocontrôle négatif sur l’hexokinase. Un niveau énergétique bas (AMP) active PFK-1. Le fructose-1,6-bisphosphate active la pyruvate kinase par activation anticipée (feed-forward).",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m09-enzymes-neoglucogenese",
+      "name": "Métabolisme des glucides — M09 : enzymes spécifiques de la néoglucogenèse",
+      "errors": 4,
+      "detail": "Réponses données : E. Réponses attendues : A, B, C, D. Les quatre enzymes spécifiques ont été oubliées et E cochée à tort. À connaître dans l’ordre des réactions : pyruvate carboxylase (pyruvate → oxaloacétate) ; phosphoénolpyruvate carboxykinase/PEPCK (oxaloacétate → phosphoénolpyruvate) ; fructose-1,6-bisphosphatase (fructose-1,6-bisphosphate → fructose-6-phosphate) ; glucose-6-phosphatase (glucose-6-phosphate → glucose). Hexokinase/glucokinase catalyse au contraire glucose → glucose-6-phosphate et n’est pas une enzyme spécifique de la néoglucogenèse.",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m11-glycerol-neoglucogenese",
+      "name": "Métabolisme des glucides — M11 : glycérol et néoglucogenèse",
+      "errors": 2,
+      "detail": "Réponses données : A, B, D, E. Réponses attendues : A, B, C, D. C oubliée et E cochée à tort. À retenir : le glycérol provient de la lipolyse des triglycérides. La glycérol kinase le transforme en glycérol-3-phosphate en consommant de l’ATP. La glycérol-3-phosphate déshydrogénase le convertit ensuite en dihydroxyacétone phosphate (DHAP) avec le NAD⁺. Le DHAP rejoint la néoglucogenèse au niveau des trioses phosphates. Le glycérol n’est pas d’abord transformé en alanine.",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m14-regulation-glycemie",
+      "name": "Métabolisme des glucides — M14 : mécanismes hyperglycémiants et hypoglycémiants",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C. Réponses attendues : A, B, C, D. D oubliée. À retenir : glycogénolyse et néoglucogenèse augmentent la disponibilité du glucose et sont hyperglycémiantes ; glycogénogenèse et glycolyse consomment/stockent le glucose et sont hypoglycémiantes. Ne pas confondre glycogénolyse (déstockage) et glycogénogenèse (stockage).",
+      "date": "2026-12-21",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-glucides-m15-insuline-glucagon",
+      "name": "Métabolisme des glucides — M15 : régulation hormonale, glucagon et insuline",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C. Réponses attendues : A, B, C, D. D oubliée. À retenir : le glucagon est hyperglycémiant ; il stimule notamment glycogénolyse et néoglucogenèse et inhibe glycogénogenèse. L’insuline est hypoglycémiante ; elle favorise l’utilisation et le stockage du glucose, stimule la glycogénogenèse et inhibe glycogénolyse et néoglucogenèse. Leurs effets métaboliques sont globalement antagonistes.",
+      "date": "2026-12-21",
       "status": "fragile"
     }
   ]
