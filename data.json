@@ -264,5 +264,87 @@
       "date": "2026-12-21",
       "status": "fragile"
     }
+  ],
+  "4::0": [
+    {
+      "id": "physio-ch1-pm02-types-muscles",
+      "name": "Physiologie — Chapitre 1, PM02 : les trois types de muscles",
+      "errors": 1,
+      "detail": "Réponses données : B, C. Réponse attendue : C. B cochée à tort. À retenir : le muscle cardiaque est un muscle strié (il partage donc des caractéristiques histologiques avec le muscle squelettique) et possède une activité propre/automatique modulée par le système nerveux ; le muscle lisse est involontaire, avec une contraction lente et prolongée.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm03-macroscopie",
+      "name": "Physiologie — Chapitre 1, PM03 : macroscopie, formes et paramètres fonctionnels",
+      "errors": 1,
+      "detail": "Réponses données : D, E. Réponse attendue : D. E cochée à tort. À retenir : le muscle droit de l’abdomen n’est pas un muscle digastrique à deux ventres ; ne pas confondre les muscles à plusieurs ventres avec les muscles présentant des intersections tendineuses.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm04-enveloppes-conjonctives",
+      "name": "Physiologie — Chapitre 1, PM04 : enveloppes conjonctives",
+      "errors": 1,
+      "detail": "Réponses données : D. Réponses attendues : B, D. B oubliée. À retenir, de la superficie vers la profondeur : épimysium autour du muscle entier → périmysium autour d’un faisceau → endomysium autour d’une fibre musculaire. Ces enveloppes sont conjonctives, pas contractiles.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm06-reticulum-triade",
+      "name": "Physiologie — Chapitre 1, PM06 : réticulum sarcoplasmique, système T et triade",
+      "errors": 2,
+      "detail": "Réponses données : B, D, E. Réponses attendues : A, B, C, D, E. A et C oubliées. À retenir : le réticulum sarcoplasmique est un réseau de tubules parallèle aux myofibrilles ; ses renflements terminaux sont les citernes/sacs. Chez l’Homme, les tubules T entourent les myofibrilles à la jonction A-I. Un tubule T associé à deux citernes terminales forme une triade. Le réticulum sarcoplasmique est la forme spécialisée du réticulum endoplasmique dans la cellule musculaire.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm07-myofibrille-striation",
+      "name": "Physiologie — Chapitre 1, PM07 : myofibrilles, striation et propriétés optiques",
+      "errors": 1,
+      "detail": "Réponses données : A, D, E. Réponses attendues : A, E. D cochée à tort. À retenir : la zone H est au centre de la bande A ; la strie Z traverse le sarcomère et délimite ses extrémités ; la bande M est située au milieu de la zone H. Ne pas inverser les positions de H et Z.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm09-myosine-filaments-epais",
+      "name": "Physiologie — Chapitre 1, PM09 : myosine et filaments épais",
+      "errors": 2,
+      "detail": "Réponses données : C, D. Réponses attendues : A, C. A oubliée et D cochée à tort. À retenir : dans la myosine, la méromyosine lourde comprend les têtes globuleuses S1 et la partie S2 (tige/segment reliant les têtes à la queue) ; ne pas inverser S1 et S2. La myosine forme les filaments épais.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm10-actine-filaments-fins",
+      "name": "Physiologie — Chapitre 1, PM10 : actine, filaments fins et géométrie",
+      "errors": 1,
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, C, D, E. E oubliée. À retenir : selon le schéma de géométrie du cours, au niveau de la strie Z, la disposition des filaments fins est quadratique ; chaque filament fin se termine au contact de quatre filaments Z. Revoir le schéma pour fixer cette organisation.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm11-classifications-fibres",
+      "name": "Physiologie — Chapitre 1, PM11 : classifications d’Engel, Brooke et Kaiser",
+      "errors": 1,
+      "detail": "Réponses données : A, D. Réponses attendues : A, C, D. C oubliée. À retenir : les fibres de type IIa ont leur ATPase inactivée dans la plage de pH 4,6 à 4,8, d’après les valeurs du QCM/cours. Conserver les seuils de pH associés aux différents types de fibres.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm12-comparatif-fibres",
+      "name": "Physiologie — Chapitre 1, PM12 : comparaison des fibres ST, FTa et FTb",
+      "errors": 1,
+      "detail": "Réponses données : A, D. Réponses attendues : A, C, D. C oubliée. À retenir : les fibres FTb ont une capacité glycolytique très élevée, une faible teneur en lipides et des plaques motrices décrites comme compliquées dans le cours. Les fibres ST sont plutôt oxydatives et résistantes à la fatigue ; les FTa présentent un profil intermédiaire.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch1-pm15-synthese-fibres",
+      "name": "Physiologie — Chapitre 1, PM15 : synthèse sur les fibres et électrostimulation",
+      "errors": 1,
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, D. C cochée à tort. À retenir : les fibres lentes développent une tension moins rapidement et sont adaptées au maintien d’un effort prolongé ; elles ne sont pas caractérisées par une forte tension maintenue peu longtemps. Les fibres IIa sont moins fatigables que les IIb.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    }
   ]
 }
