@@ -346,5 +346,55 @@
       "date": "2026-12-22",
       "status": "fragile"
     }
+  ],
+  "6::1": [
+    {
+      "id": "chimie-ch2-ch01-nombres-quantiques",
+      "name": "Chimie générale — Chapitre 2, CH01 : nombres quantiques et couches",
+      "errors": 1,
+      "detail": "Réponses données : B, C. Réponses attendues : B, C, E. E oubliée. À retenir : le spin s vaut +1/2 ou −1/2 ; capacité maximale d’une couche n = 2n². Pour M (n=3) : 18 électrons.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "chimie-ch2-ch03-configurations",
+      "name": "Chimie générale — Chapitre 2, CH03 : configurations électroniques",
+      "errors": 1,
+      "detail": "Réponses données : A, D. Réponses attendues : A, B, D. B oubliée. À retenir : oxygène Z=8 : 1s² 2s² 2p⁴ ; représentation de Lewis/cases quantiques : 3 doublets et 2 électrons célibataires dans la sous-couche 2p.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "chimie-ch2-ch04-lewis-covalence",
+      "name": "Chimie générale — Chapitre 2, CH04 : Lewis et liaison covalente",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C, D. Réponses attendues : A, B, D. C cochée à tort. À retenir : rompre une liaison covalente nécessite de fournir de l’énergie ; former une liaison libère de l’énergie.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "chimie-ch2-ch10-liaison-hydrogene",
+      "name": "Chimie générale — Chapitre 2, CH10 : liaison hydrogène",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C, E. Réponses attendues : A, B, E. C cochée à tort. À retenir : la liaison hydrogène est une interaction intermoléculaire particulière de type dipôle-dipôle, pas une liaison covalente ; elle implique typiquement H lié à F, O ou N.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "chimie-ch2-ch14-effet-mesomere",
+      "name": "Chimie générale — Chapitre 2, CH14 : effet mésomère et résonance",
+      "errors": 1,
+      "detail": "Réponses données : B, C. Réponses attendues : B, C, D. D oubliée. À retenir : dans les systèmes conjugués, l’effet mésomère peut avoir une influence beaucoup plus importante que l’effet inductif. Les formes-limites représentent différentes écritures de la délocalisation électronique.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    },
+    {
+      "id": "chimie-ch2-ch15-synthèse",
+      "name": "Chimie générale — Chapitre 2, CH15 : pièges de synthèse",
+      "errors": 1,
+      "detail": "Réponses données : A, E. Réponses attendues : A, C, E. C oubliée. À retenir : sur une période, de gauche à droite, le rayon atomique diminue et l’énergie d’ionisation augmente. Une liaison de multiplicité plus élevée est généralement plus courte et plus forte.",
+      "date": "2026-12-22",
+      "status": "fragile"
+    }
   ]
 }
