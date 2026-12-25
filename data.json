@@ -438,5 +438,25 @@
       "date": "2026-12-25",
       "status": "fragile"
     }
+  ],
+  "3::4": [
+    {
+      "id": "science-bio-cours5-qcm-griffith-avery-2026-12-25",
+      "name": "Sciences biologiques — Cours 5, QCM : Griffith et Avery, facteur transformant",
+      "errors": 2,
+      "detail": "Réponses données : A, B. Réponses attendues : B, D. Erreurs : A cochée à tort et D oubliée. À retenir : dans l'expérience de Griffith (1928), les bactéries S tuées par la chaleur seules ne provoquent pas la mort des souris ; associées à des bactéries R vivantes, elles permettent de retrouver des bactéries S virulentes. Griffith met en évidence un phénomène de transformation, sans identifier biochimiquement le facteur transformant. Avery et ses collègues (1944) montrent que ce facteur est l'ADN.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    }
+  ],
+  "3::5": [
+    {
+      "id": "science-bio-cours6-qcm-marqueurs-microsatellites-2026-12-25",
+      "name": "Sciences biologiques — Cours 6, QCM : marqueurs moléculaires et spéciation",
+      "errors": 1,
+      "detail": "Réponses données : B, C. Réponses attendues : A, B, C. Erreur : A oubliée. À retenir : les séquences non codantes peuvent être utilisées comme marqueurs moléculaires. Les microsatellites sont de courtes séquences d'ADN répétées ; le nombre de répétitions varie et ces variations peuvent constituer des allèles marqueurs utiles pour étudier la diversité génétique et la différenciation des populations.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    }
   ]
 }
