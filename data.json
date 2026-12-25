@@ -39,6 +39,30 @@
       "detail": "Réponses cochées : « Elle peut contribuer à la coloration d’aliments chauffés » et « Elle implique un sucre réducteur et une fonction aminée ». Proposition oubliée : « Elle correspond à une réaction de brunissement non enzymatique ». À retenir : la réaction de Maillard est un brunissement non enzymatique mettant en jeu un sucre réducteur et une fonction aminée ; ses produits peuvent contribuer à la coloration et aux arômes des aliments chauffés.",
       "date": "2026-12-22",
       "status": "fragile"
+    },
+    {
+      "id": "bioch-c1-qcm1-maillard-2026-12-25",
+      "name": "Biochimie — Chapitre 1, QCM 1 : réaction de Maillard",
+      "errors": 2,
+      "detail": "Réponses données : A, B, C. Réponses attendues : B, C, D. Erreurs : A cochée à tort et D oubliée. À retenir : la réaction de Maillard est un brunissement non enzymatique qui implique un sucre réducteur et une fonction aminée ; elle peut contribuer à la coloration des aliments chauffés. Ne pas la confondre avec une simple réaction d’oxydation.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c1-qcm5-pouvoir-reducteur-2026-12-25",
+      "name": "Biochimie — Chapitre 1, QCM 5 : pouvoir réducteur des oses",
+      "errors": 1,
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. Proposition B oubliée. À retenir dans le cadre des oses classiques du cours : l’équilibre entre forme cyclique et forme ouverte permet à la fonction carbonyle de réapparaître ; cette ouverture explique leur pouvoir réducteur. Un carbone anomérique libre est associé au pouvoir réducteur.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c1-qcm8-diastereoisomeres-2026-12-25",
+      "name": "Biochimie — Chapitre 1, QCM 8 : diastéréoisomères",
+      "errors": 1,
+      "detail": "Réponses données : A, B, E. Réponses attendues : A, B, D, E. Proposition D oubliée. À retenir : deux diastéréoisomères sont des stéréoisomères qui ne sont pas images miroir l’un de l’autre. Les énantiomères sont au contraire des images miroir non superposables. Les épimères diffèrent sur un seul carbone asymétrique.",
+      "date": "2026-12-25",
+      "status": "fragile"
     }
   ],
   "6::0": [
