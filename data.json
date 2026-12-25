@@ -404,5 +404,39 @@
       "date": "2026-12-22",
       "status": "fragile"
     }
+  ],
+  "4::1": [
+    {
+      "id": "physio-ch2-qcm02-hernie-racine",
+      "name": "Acte moteur — QCM 2 : hernie discale et racine nerveuse",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, C. Réponses attendues : A, B, C, E. Proposition E oubliée. À retenir : une hernie discale peut comprimer une racine nerveuse à proximité ; cette compression peut provoquer des manifestations neurologiques.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch2-qcm03-neurone-axone",
+      "name": "Acte moteur — QCM 3 : axone et dendrites",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, C, D. Réponses attendues : A, C, D. Proposition B cochée à tort. À retenir : un neurone possède généralement un seul axone et plusieurs dendrites.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch2-qcm04-unite-motrice",
+      "name": "Acte moteur — QCM 4 : définition de l’unité motrice",
+      "errors": 1,
+      "detail": "Réponse donnée : E. Réponses attendues : A, E. Proposition A oubliée. À retenir : une unité motrice comprend un motoneurone alpha et toutes les fibres musculaires qu’il innerve. Les unités motrices fines comportent peu de fibres par motoneurone.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch2-qcm07-depolarisation-na-k",
+      "name": "Acte moteur — QCM 7 : dépolarisation et flux ioniques",
+      "errors": 1,
+      "detail": "Réponse donnée : A, B, C, D. Réponses attendues : A, B, D. Proposition C cochée à tort. À retenir : le récepteur nicotinique de l’acétylcholine est un canal cationique ; l’entrée nette de Na⁺ contribue fortement à la dépolarisation. Ne pas attribuer la dépolarisation à la seule sortie de K⁺.",
+      "date": "2026-12-25",
+      "status": "fragile"
+    }
   ]
 }
