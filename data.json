@@ -295,6 +295,70 @@
       "detail": "Réponses données : A, B, C. Réponses attendues : A, B, C, D. D oubliée. À retenir : le glucagon est hyperglycémiant ; il stimule notamment glycogénolyse et néoglucogenèse et inhibe glycogénogenèse. L’insuline est hypoglycémiante ; elle favorise l’utilisation et le stockage du glucose, stimule la glycogénogenèse et inhibe glycogénolyse et néoglucogenèse. Leurs effets métaboliques sont globalement antagonistes.",
       "date": "2026-12-21",
       "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm01-glycolyse-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 1 : bilan énergétique de la glycolyse",
+      "errors": 2,
+      "detail": "Réponses données : C, D, E. Réponses attendues : A, C, D. Erreurs : A oubliée et E cochée à tort. À retenir : la glycolyse se déroule dans le cytosol et peut fonctionner en aérobiose comme en anaérobiose. Elle consomme 2 ATP dans la première phase et en produit 4 dans la seconde, soit un bilan net de 2 ATP par glucose.",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm04-pyruvate-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 4 : devenir du pyruvate",
+      "errors": 1,
+      "detail": "Réponses données : A, B, D. Réponses attendues : A, B, C, D. C oubliée. À retenir : en anaérobiose, le pyruvate est transformé en lactate par la lactate déshydrogénase avec intervention du NADH. En aérobiose, il est transformé en acétyl-CoA par décarboxylation oxydative avant d’entrer dans le cycle de Krebs.",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm05-regulation-glycolyse-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 5 : enzymes irréversibles et régulation de la glycolyse",
+      "errors": 1,
+      "detail": "Réponses données : A, B, E. Réponses attendues : A, B, C, E. C oubliée. À retenir : les trois enzymes irréversibles de la glycolyse sont l’hexokinase, la phosphofructokinase-1 (PFK1) et la pyruvate kinase. Un niveau élevé d’ATP inhibe la glycolyse, tandis qu’un niveau énergétique bas, signalé notamment par l’AMP, favorise son activation.",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm07-substrats-neoglucogenese-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 7 : substrats de la néoglucogenèse",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C. Réponses attendues : A, B, C, D. D oubliée. À retenir : l’alanine et le lactate rejoignent la néoglucogenèse au niveau du pyruvate ; le glycérol rejoint la voie au niveau des trioses phosphates, via la dihydroxyacétone phosphate (DHAP).",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm08-cycles-cori-alanine-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 8 : cycle de Cori et cycle glucose-alanine",
+      "errors": 1,
+      "detail": "Réponses données : A, B, D, E. Réponses attendues : A, B, D. E cochée à tort. À retenir : dans le cycle de Cori, le lactate produit notamment par le muscle rejoint le foie où il peut servir à reformer du glucose. Dans le cycle glucose-alanine, l’alanine transporte vers le foie le squelette carboné issu du muscle. Le glycérol n’est pas un élément obligatoire de ces deux cycles.",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm10-glycogenogenese-udp-glucose-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 10 : formation de l’UDP-glucose",
+      "errors": 1,
+      "detail": "Réponses données : A, C, D. Réponses attendues : A, B, C, D. B oubliée. À retenir : le glucose-6-phosphate est converti en glucose-1-phosphate par la phosphoglucomutase, puis le glucose-1-phosphate est transformé en UDP-glucose par l’UDP-glucose pyrophosphorylase. L’UDP-glucose (uridine diphosphate-glucose) est la forme activée du glucose utilisée pour la synthèse du glycogène.",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm11-ramifications-glycogene-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 11 : allongement et ramifications du glycogène",
+      "errors": 1,
+      "detail": "Réponses données : B, C, E. Réponses attendues : A, B, C, E. A oubliée. À retenir : la glycogène synthétase allonge la chaîne en formant des liaisons α(1→4). L’enzyme de branchement, appelée dans le cours amylo α1-4, α1-6 transglucosidase, crée les liaisons α(1→6) des ramifications.",
+      "date": "2026-12-26",
+      "status": "fragile"
+    },
+    {
+      "id": "bioch-c2-qcm12-glycogenolyse-2026-12-26",
+      "name": "Métabolisme des glucides — QCM 12 : glycogénolyse",
+      "errors": 1,
+      "detail": "Réponses données : B, C. Réponses attendues : B, C, D. D oubliée. À retenir : la glycogénolyse commence à partir des extrémités non réductrices du glycogène. La glycogène phosphorylase dégrade le glycogène et libère directement du glucose-1-phosphate.",
+      "date": "2026-12-26",
+      "status": "fragile"
     }
   ],
   "4::0": [
