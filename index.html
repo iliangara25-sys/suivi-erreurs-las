@@ -155,7 +155,7 @@ const listHost=document.createElement("div");listHost.className="notions";host.a
 if(!list.length){const empty=document.createElement("div");empty.className="empty";empty.textContent="Aucune erreur enregistrée dans ce chapitre pour le moment.";listHost.append(empty)}
 function splitErrorDetail(detail){
  const raw=String(detail||"").replace(/\s+/g," ").trim();
- const given=raw.match(/(?:Réponses données|Réponse donnée|Réponses cochées)\s*:\s*([^.]*)/i);
+ const given=raw.match(/(?:Réponses données|Réponse donnée|Réponses cochées)\s*:\s*([\s\S]*?)(?=\s+(?:Réponses attendues|Réponse attendue|Erreurs?|Proposition[s]? oubliée[s]?)\s*:|\.|$)/i);
  const expected=raw.match(/(?:Réponses attendues|Réponse attendue)\s*:\s*([^.]*)/i);
  const retained=raw.match(/À retenir\s*:\s*([\s\S]*)/i);
  const mistakes=raw.match(/(?:Erreurs?|Proposition[s]? oubliée[s]?)\s*:\s*([\s\S]*?)(?=À retenir\s*:|$)/i);
