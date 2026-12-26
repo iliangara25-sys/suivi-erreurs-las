@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101522">
+<title>Fiche Cours 5 &amp; 6 — Génomes et évolution</title>
+<style>
+:root{color-scheme:dark;--bg:#090e1b;--panel:#17233b;--line:#35496e;--txt:#f4f6ff;--muted:#aab8d2;--accent:#c4b5fd}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 12% 0%,#38236d 0,transparent 37%),radial-gradient(ellipse at 92% 18%,#10465b 0,transparent 33%),var(--bg);color:var(--txt);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:28px 5vw 18px}h1{font-size:clamp(25px,4vw,38px);margin:0;line-height:1.2}header p,.muted{color:var(--muted)}
+main{max-width:1080px;margin:auto;padding:0 18px 60px}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 20px}
+.btn{display:inline-block;text-decoration:none;color:white;background:linear-gradient(135deg,#7954d8,#4e49a5);border:1px solid #a78bfa;border-radius:11px;padding:10px 15px;font-weight:700}
+section{background:linear-gradient(145deg,#1c2b49,#121c31);border:1px solid var(--line);border-radius:17px;padding:20px;margin:14px 0;box-shadow:0 12px 30px #02061744}
+h2{font-size:22px;margin:0 0 10px;color:#d7c9ff}h3{font-size:17px;margin:17px 0 6px;color:#a9e7ee}
+p{margin:7px 0}ul,ol{padding-left:23px}li{margin:5px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mini{background:#111c30;border:1px solid #35496e;border-radius:12px;padding:13px}.mini b{color:#d7c9ff}
+.formula{background:#0d1729;border:1px solid #435779;border-radius:10px;padding:12px;margin:10px 0;font-weight:650}
+.tag{display:inline-block;border:1px solid #647da8;border-radius:20px;padding:2px 9px;color:#d9e4ff;font-size:12px;margin-right:5px}
+.warn{border-left:4px solid #f0bb62;padding:9px 13px;background:#2c2630;border-radius:7px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+td,th{border:1px solid #405477;padding:9px;text-align:left;vertical-align:top}
+th{background:#253858;color:#e4eaff}
+@media(max-width:680px){section{padding:15px}table{display:block;overflow-x:auto;white-space:normal}}
+@media print{body{background:white;color:#111}header p,.muted{color:#444}.nav{display:none}section{break-inside:avoid;background:white;color:#111;border:1px solid #aaa;box-shadow:none}h2,h3,.mini b{color:#222}.mini,.formula,.warn{background:#f5f5f5;color:#111}th{background:#eee;color:#111}td,th{border-color:#999}}
+</style>
+</head>
+<body>
+<header>
+<h1>Cours 5 &amp; Cours 6 — Génomes et Évolution</h1>
+<p>Fiche de révision LAS · Sciences biologiques · Université de Lille · ILIS · Dr Ludivine Canivet</p>
+<div class="nav"><a class="btn" href="../index.html">← Retour au suivi des erreurs</a><a class="btn" href="#" onclick="window.print();return false">Imprimer / enregistrer en PDF</a></div>
+</header>
+<main>
+<section>
+<h2>1. Cours 5 — Transferts horizontaux et diversification des génomes</h2>
+<p>Contrairement aux <b>transferts verticaux</b> (transmission de génération en génération au cours de la reproduction), les <b>transferts horizontaux</b> sont des échanges de matériel génétique hors reproduction. Ils enrichissent les génomes et sont rendus possibles par l’<b>unicité de l’ADN</b>, même entre espèces très éloignées.</p>
+<table>
+<tr><th>Mécanisme / vecteur</th><th>Principe et exemple du cours</th><th>Conséquence / application</th></tr>
+<tr><td><b>Transformation</b></td><td>Transfert naturel d’ADN étranger libre à une cellule receveuse. Expériences de <b>Griffith (1928)</b> sur les pneumocoques S (virulents) et R (non virulents).</td><td>Acquisition de nouveaux caractères transmissibles (ex. R vivantes + S tuées → S virulentes).</td></tr>
+<tr><td><b>Conjugaison</b></td><td>Contact direct entre deux bactéries via un <b>pont cytoplasmique</b> et transfert d’un <b>plasmide</b> (ADN circulaire distinct du chromosome).</td><td>Diffusion rapide de gènes de résistance aux antibiotiques (microbiotes intestinaux).</td></tr>
+<tr><td><b>Bactérie → eucaryote</b></td><td><i>Agrobacterium tumefaciens</i> transfère de l’ADN plasmidique dans une cellule végétale, où il s’intègre au génome.</td><td>Tumeurs végétales ; utilisé en biotechnologie pour créer des plantes transgéniques.</td></tr>
+<tr><td><b>Virus</b></td><td>Intégration du matériel génétique viral dans des cellules <b>procaryotes ou eucaryotes</b>.</td><td>Virus modifiés utilisés en thérapie génique.</td></tr>
+</table>
+<h3>Repères chronologiques : Griffith, Avery et l’ADN</h3>
+<ul>
+<li><b>1928 — Frederick Griffith :</b> les bactéries S tuées par la chaleur <i>seules</i> sont inoffensives (survie). En présence de bactéries R vivantes, il y a infection, mort et apparition de S virulentes. Griffith n’identifie pas encore le facteur transformant.</li>
+<li><b>1944 — Oswald Avery :</b> démontre que le facteur transformant est de l’<b>ADN</b>.</li>
+<li><b>1953 :</b> détermination de la structure de la molécule d’ADN.</li>
+</ul>
+<h3>Conséquences évolutives, phylogénie et rétrovirus</h3>
+<ul>
+<li><b>Arbres phylogénétiques :</b> les transferts horizontaux peuvent rendre des arbres contradictoires selon le gène étudié (ex. phénylalanine ARNt synthétase entre ancêtres de <i>Salmonella</i> et <i>Streptomyces</i>). L’<b>ARN ribosomique (ARNr)</b> reste le marqueur de référence car il est très conservé, universel et peu sujet aux transferts horizontaux.</li>
+<li><b>Rétrovirus et placenta :</b> la <b>syncytine humaine</b> (indispensable à la mise en place du placenta par fusion cellulaire) présente <b>plus de 80 % d’identité</b> avec une protéine d’enveloppe du rétrovirus <b>MPMV</b>. L’intégration a touché les <b>cellules germinales</b> (futurs gamètes).</li>
+<li><b>Génome humain :</b> les séquences d’ADN d’origine rétrovirale représentent <b>8 % du génome humain</b>.</li>
+</ul>
+</section>
+<section>
+<h2>2. Cours 5 — Antibiorésistance et biotechnologies</h2>
+<h3>Antibiorésistance</h3>
+<p>L’antibiotique ne crée pas la résistance : il tue les bactéries sensibles et <b>sélectionne</b> les bactéries naturellement résistantes, qui se multiplient puis transmettent leur gène par conjugaison. Les excréments animaux participent à leur dissémination.</p>
+<h3>Plasmide recombinant</h3>
+<p>Les <b>enzymes de restriction</b> découpent l’ADN à des sites précis pour insérer un gène d’intérêt dans un plasmide. Exemple du cours : production d’<b>hormone de croissance humaine</b> par <i>Escherichia coli</i>.</p>
+<h3><i>Molecular Pharming</i>® (1992, Limagrain)</h3>
+<p>Production de protéines pharmaceutiques recombinantes par des <b>OGM végétaux</b>.</p>
+<div class="grid">
+<div class="mini"><b>Avantages de production</b><p>Économique ; production en champs ; possibilité de produire des protéines complexes (anticorps).</p></div>
+<div class="mini"><b>Applications et ciblage</b><p>Vaccins oraux ; ciblage tissulaire (grains, cytosol, chloroplastes).</p></div>
+<div class="mini"><b>Sécurité sanitaire</b><p>Selon le cours : pas de pathogènes végétaux connus contaminants pour l’Homme ou l’animal.</p></div>
+</div>
+</section>
+<section>
+<h2>3. Cours 6 — L’évolution des génomes au sein des populations</h2>
+<p>Une <b>population</b> est un ensemble d’individus d’une même espèce vivant dans un même milieu. Lorsqu’un gène possède plusieurs allèles issus de mutations, on parle de <b>polymorphisme</b>.</p>
+<h3>Fréquences alléliques</h3>
+<ul><li>Chez les diploïdes, la fréquence d’un allèle = nombre d’exemplaires de cet allèle / nombre total d’allèles.</li><li>Exemple : 6 individus diploïdes possèdent 12 allèles pour un locus.</li><li>La somme des fréquences alléliques vaut toujours <b>1 (100 %)</b>.</li></ul>
+<div class="formula">Fréquence d’un allèle = nombre de copies de cet allèle ÷ nombre total de copies alléliques.</div>
+<h3>Modèle de Hardy-Weinberg</h3>
+<p>La loi de Hardy-Weinberg prévoit la <b>stabilité des fréquences alléliques</b> d’une génération à l’autre dans cinq conditions théoriques :</p>
+<ol><li>Population de dimension <b>infinie</b>.</li><li>Unions et gamètes au <b>hasard</b> (panmixie).</li><li><b>Pas de migration</b>.</li><li><b>Pas de sélection naturelle</b>.</li><li>Taux de <b>mutations nul</b>.</ol>
+<p>Les écarts observés dans la nature révèlent l’action de forces évolutives.</p>
+</section>
+<section>
+<h2>4. Cours 6 — Les forces évolutives</h2>
+<table>
+<tr><th>Force évolutive</th><th>Mécanisme</th><th>Effet sur la diversité génétique</th></tr>
+<tr><td><b>Mutations</b></td><td>Variations de la séquence d’ADN créant de nouveaux allèles (neutres, favorables ou défavorables selon le milieu).</td><td>Source première de nouveaux allèles et de polymorphisme.</td></tr>
+<tr><td><b>Sélection naturelle</b></td><td>Survie et reproduction différentielles (ex. souris à abajoues de l’Arizona : allèle foncé <b>D</b> du gène <b>MC1R</b> favorisé sur roche sombre).</td><td>Augmente la fréquence des allèles avantageux ; maintient la diversité globale selon les milieux.</td></tr>
+<tr><td><b>Dérive génétique</b></td><td>Évolution <b>aléatoire</b> des fréquences alléliques dans une population de taille finie (d’autant plus forte que l’effectif est petit).</td><td>Perte possible d’un allèle bénéfique (0 %) ou fixation d’un allèle néfaste (100 %). Réduit la diversité intra-population.</td></tr>
+<tr><td><b>Migrations</b></td><td>Déplacements limités ou favorisés par des barrières naturelles (océans, montagnes…).</td><td>Maintient les flux génétiques ou différencie génétiquement des populations isolées.</td></tr>
+<tr><td><b>Unions non aléatoires</b></td><td>Préférences sexuelles / hiérarchie (animaux), barrières culturelles ou sociales (Homme), gènes d’incompatibilité (végétaux).</td><td>Écarte la population de l’équilibre de panmixie et favorise la différenciation.</td></tr>
+</table>
+<h3>Deux cas extrêmes de dérive génétique</h3>
+<div class="grid">
+<div class="mini"><b>Effet goulot d’étranglement</b><p>Réduction brutale de la population par une <b>catastrophe</b> (séisme, inondation, incendie), laissant un échantillon aléatoire de survivants sensible à la dérive sur plusieurs générations.</p></div>
+<div class="mini"><b>Effet fondateur</b><p>Un petit groupe se détache d’une population source pour <b>coloniser</b> un nouveau milieu et s’isole, avec une diversité initiale non représentative.</p></div>
+</div>
+</section>
+<section>
+<h2>5. Cours 6 — Environnement, marqueurs neutres et spéciation</h2>
+<h3>Environnement</h3>
+<ul><li><b>Facteurs abiotiques :</b> facteurs physico-chimiques (température, humidité, salinité…).</li><li><b>Facteurs biotiques :</b> relations intraspécifiques (coopération, compétition) et interspécifiques (prédation, compétition, parasitisme).</li></ul>
+<h3>Séquences non codantes et microsatellites</h3>
+<p>Les séquences non codantes ne produisent pas de protéines et, selon la fiche de cours fournie, ne sont pas soumises à la sélection naturelle. Les <b>microsatellites</b> sont de courtes séquences répétées qui servent d’allèles marqueurs pour suivre la diversité génétique.</p>
+<h3>Spéciation</h3>
+<p>L’accumulation de différenciations génétiques entre populations peut limiter les échanges de gènes et <b>peut conduire</b> à la formation de nouvelles espèces distinctes.</p>
+</section>
+<section>
+<h2>6. Points de vigilance anti-pièges</h2>
+<div class="warn"><b>Griffith (1928) ≠ Avery (1944) :</b> les bactéries S tuées par la chaleur seules laissent la souris vivante. C’est Oswald Avery en 1944 qui montre que le facteur transformant est l’ADN. La structure de l’ADN est déterminée en 1953.</div>
+<div class="warn"><b>Antibiorésistance :</b> l’antibiotique ne provoque pas la mutation de résistance dans cette présentation du cours ; il exerce une pression de sélection sur les bactéries résistantes déjà présentes.</div>
+<div class="warn"><b>Hardy-Weinberg :</b> retenir les cinq conditions ensemble : effectif infini, panmixie, absence de migration, absence de sélection, absence de mutation.</div>
+<div class="warn"><b>Dérive génétique :</b> phénomène aléatoire, plus marqué dans les petites populations ; ne pas la confondre avec la sélection naturelle.</div>
+<div class="warn"><b>Microsatellites :</b> courtes séquences répétées utilisées comme marqueurs pour étudier la diversité génétique.</div>
+</section>
+<footer class="muted" style="text-align:center;padding:15px">Fiche intégrée à partir du texte de révision fourni : Sciences biologiques, cours 5 &amp; 6 — Génomes et Évolution (ULille / ILIS).</footer>
+</main>
+</body></html>
