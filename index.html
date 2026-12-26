@@ -137,6 +137,9 @@ if(selectedSubject===3 && selectedChapter===2){
 if(selectedSubject===3 && selectedChapter===3){
  const fiche=document.createElement("a");fiche.className="btn primary";fiche.href="fiches/poly4.html";fiche.textContent="📘 Ouvrir la fiche POLY4";fiche.style.textDecoration="none";fiche.style.display="inline-block";bar.append(fiche);
 }
+if(selectedSubject===3 && (selectedChapter===4 || selectedChapter===5)){
+ const fiche=document.createElement("a");fiche.className="btn primary";fiche.href="fiches/cours5-6-genomes-evolution.html";fiche.textContent="📘 Ouvrir la fiche COURS 5 & 6 — GÉNOMES ET ÉVOLUTION";fiche.style.textDecoration="none";fiche.style.display="inline-block";bar.append(fiche);
+}
 host.append(bar);
 exp.onclick=()=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.href=u;a.download="suivi-erreurs-las.json";a.click();URL.revokeObjectURL(u)};
 if(selectedSubject===6 && selectedChapter===0){
