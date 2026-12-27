@@ -546,5 +546,31 @@
       "date": "2026-12-25",
       "status": "fragile"
     }
+  ],
+  "4::2": [
+    {
+      "id": "physio-ch3-qcm-final-q04-rheobase-chronaxie-2026-12-27",
+      "name": "Contraction musculaire — QCM final, Q4 : rhéobase et chronaxie",
+      "errors": 1,
+      "detail": "Réponses données : A, B, C, D. Réponses attendues : A, B, D. Erreur : C cochée à tort. À retenir : la chronaxie est une durée, exprimée en ms ; la rhéobase est une intensité, exprimée en mA. La chronaxie correspond à la durée minimale nécessaire avec une intensité égale à deux fois la rhéobase.",
+      "date": "2026-12-27",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch3-qcm-final-q05-weiss-2026-12-27",
+      "name": "Contraction musculaire — QCM final, Q5 : loi de Weiss et conversions",
+      "errors": 3,
+      "detail": "Réponse donnée : B. Réponses attendues : A, C, D. Erreurs : A et C oubliées, B cochée à tort. À retenir : Q = I × t. Pour 10 mA pendant 4 ms : Q = 40 mA·ms = 0,04 mC = 40 µC = 0,00004 C. La quantité d'électricité dépend de l'intensité et de la durée. Revoir la conversion mA → A et ms → s.",
+      "date": "2026-12-27",
+      "status": "fragile"
+    },
+    {
+      "id": "physio-ch3-qcm-final-q15-bras-levier-2026-12-27",
+      "name": "Contraction musculaire — QCM final, Q15 : torque et bras de levier",
+      "errors": 1,
+      "detail": "Réponses données : A, C. Réponses attendues : A, B, C. Erreur : B oubliée. À retenir : le bras de levier est la distance perpendiculaire entre l'axe de rotation et la ligne d'action de la force. Le torque désigne un moment de force ; la microgravité peut favoriser la perte musculaire et osseuse.",
+      "date": "2026-12-27",
+      "status": "fragile"
+    }
   ]
 }
