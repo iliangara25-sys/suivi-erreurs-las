@@ -572,5 +572,29 @@
       "date": "2026-12-27",
       "status": "fragile"
     }
+  ],
+  "1::0": [
+    {
+      "id": "biocell-compartiments-qcm-microscopie-electronique-2026-12-28",
+      "name": "QCM — Compartiments cellulaires : microscopie électronique",
+      "errors": 1,
+      "question": "À propos de la microscopie électronique, quelles affirmations sont exactes ?",
+      "userAnswer": "Tu as sélectionné l’acide osmique, mais aussi deux propositions fausses : lumière visible et observation directe d’une cellule vivante en fonctionnement.",
+      "correctAnswer": "Elle utilise des lentilles électromagnétiques ; l’acide osmique est cité comme agent de contraste. Le microscope électronique fonctionne sous vide, ce qui empêche l’observation directe d’une cellule vivante en fonctionnement dans son milieu naturel.",
+      "detail": "Réponses sélectionnées : acide osmique + lumière visible + observation directe d’une cellule vivante. Réponses attendues : lentilles électromagnétiques et acide osmique. À retenir : la microscopie électronique utilise un faisceau d’électrons, des lentilles électromagnétiques et un environnement sous vide ; elle ne permet donc pas l’observation directe d’une cellule vivante en fonctionnement dans son milieu naturel.",
+      "date": "2026-12-28",
+      "status": "fragile"
+    },
+    {
+      "id": "biocell-compartiments-qcm-copii-2026-12-28",
+      "name": "QCM — Compartiments cellulaires : manteau COPII",
+      "errors": 1,
+      "question": "Quel manteau vésiculaire est principalement associé au transport antérograde du réticulum endoplasmique vers le Golgi ?",
+      "userAnswer": "COPI",
+      "correctAnswer": "COPII",
+      "detail": "Réponse donnée : COPI. Réponse attendue : COPII. À retenir : COPII assure principalement le transport antérograde du RE vers le Golgi ; COPI est principalement associé au transport rétrograde du Golgi vers le RE (et au transport entre citernes golgiennes).",
+      "date": "2026-12-28",
+      "status": "fragile"
+    }
   ]
 }
