@@ -595,7 +595,9 @@
       "detail": "Réponse donnée : COPI. Réponse attendue : COPII. À retenir : COPII assure principalement le transport antérograde du RE vers le Golgi ; COPI est principalement associé au transport rétrograde du Golgi vers le RE (et au transport entre citernes golgiennes).",
       "date": "2026-12-28",
       "status": "fragile"
-    },
+    }
+  ],
+  "1::1": [
     {
       "id": "membrane-qcm-q4-glycocalyx-2026-12-31",
       "name": "QCM membrane — Q4 : composition du glycocalyx",
