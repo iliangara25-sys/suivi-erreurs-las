@@ -116,7 +116,7 @@ function displayErrorTitle(name){
 }
 function renderDetail(){const s=catalog[selectedSubject],chapter=s.chapters[selectedChapter],k=key(selectedSubject,selectedChapter),list=data[k]||[];const host=$("detail");host.innerHTML="";const sub=document.createElement("div");sub.className="sub";sub.textContent=s.name;const h=document.createElement("h2");h.textContent=chapter;const p=document.createElement("p");p.className="sub";p.textContent=list.length+" notion(s) suivie(s) · "+list.reduce((a,n)=>a+(Number(n.errors)||0),0)+" erreur(s)";host.append(sub,h,p);
 const bar=document.createElement("div");bar.className="toolbar";const exp=document.createElement("button");exp.className="btn";exp.textContent="Exporter mes données";bar.append(exp);
-if(selectedSubject===1 && selectedChapter===0){
+if(selectedSubject===1 && selectedChapter===1){
  const fiche=document.createElement("a");fiche.className="btn primary";fiche.href="fiches/la-membrane.html";fiche.textContent="📘 Ouvrir la fiche MÉMO — LA MEMBRANE";fiche.style.textDecoration="none";fiche.style.display="inline-block";bar.append(fiche);
 }
 if(selectedSubject===1 && selectedChapter===0){
