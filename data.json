@@ -595,6 +595,46 @@
       "detail": "Réponse donnée : COPI. Réponse attendue : COPII. À retenir : COPII assure principalement le transport antérograde du RE vers le Golgi ; COPI est principalement associé au transport rétrograde du Golgi vers le RE (et au transport entre citernes golgiennes).",
       "date": "2026-12-28",
       "status": "fragile"
+    },
+    {
+      "id": "membrane-qcm-q4-glycocalyx-2026-12-31",
+      "name": "QCM membrane — Q4 : composition du glycocalyx",
+      "errors": 1,
+      "detail": "Réponse donnée : A, C, D, E. Réponses attendues : A, C, D. Erreur : E cochée à tort. À retenir : le glycocalyx/cell coat n’est pas constitué exclusivement de glycolipides. Il comprend des oligosaccharides portés par les glycoprotéines, les protéoglycanes et les glycolipides ; le support cite aussi les glycoprotéines extrinsèques fibronectine et laminine.",
+      "date": "2026-12-31",
+      "status": "fragile"
+    },
+    {
+      "id": "membrane-qcm-q5-cellcoat-mec-2026-12-31",
+      "name": "QCM membrane — Q5 : cell coat, fibronectine et laminine",
+      "errors": 2,
+      "detail": "Réponses données : A, B, E. Réponses attendues : A, B, D. Proposition D oubliée et E cochée à tort. À retenir : le cell coat comprend les oligosaccharides des glycoprotéines, protéoglycanes et glycolipides, ainsi que les glycoprotéines extrinsèques fibronectine et laminine. La fibronectine intervient notamment dans la cicatrisation, la phagocytose, la coagulation, la cohésion cellule-matrice et l’adhésion au substrat. La laminine joue un rôle équivalent dans l’adhésion.",
+      "date": "2026-12-31",
+      "status": "fragile"
+    },
+    {
+      "id": "membrane-qcm-q9-transport-actif-secondaire-2026-12-31",
+      "name": "QCM membrane — Q9 : transport actif secondaire",
+      "errors": 2,
+      "detail": "Réponses données : C, D. Réponses attendues : B, C, D, E. Propositions B et E oubliées. À retenir : le transport actif secondaire couple le transport énergétiquement défavorable d’un soluté au transport favorable d’un autre soluté selon son gradient. Le cotransporteur n’utilise pas directement l’ATP ; le gradient ionique a été établi en amont par un transport actif primaire. Symport : même direction ; antiport : directions opposées. Exemple du cours : cotransport H+/saccharose.",
+      "date": "2026-12-31",
+      "status": "fragile"
+    },
+    {
+      "id": "membrane-qcm-q14-gram-positif-negatif-2026-12-31",
+      "name": "QCM membrane — Q14 : parois des bactéries Gram + et Gram −",
+      "errors": 2,
+      "detail": "Réponses données : A, B. Réponses attendues : A, B, C, D. Propositions C et D oubliées. À retenir : Gram + : paroi épaisse de 15 à 30 nm, couche importante de peptidoglycane/muréine, ancrée par des acides téichoïques. Gram − : paroi plus mince, environ 8 à 12 nm, avec une couche de muréine mince, une couche protéique et une membrane externe.",
+      "date": "2026-12-31",
+      "status": "fragile"
+    },
+    {
+      "id": "membrane-qcm-q19-synthese-transports-2026-12-31",
+      "name": "QCM membrane — Q19 : synthèse des transports membranaires",
+      "errors": 2,
+      "detail": "Réponses données : A, B, C, D. Réponses attendues : A, B, C, E. Proposition D cochée à tort et E oubliée. À retenir : l’osmose est un transport passif de l’eau ; la pompe Na+/K+ est un transport actif primaire utilisant l’ATP (3 Na+ sortent et 2 K+ entrent) ; le transport actif secondaire exploite un gradient ionique préexistant ; la diffusion facilitée suit le gradient de concentration sans consommation directe d’ATP.",
+      "date": "2026-12-31",
+      "status": "fragile"
     }
   ]
 }
